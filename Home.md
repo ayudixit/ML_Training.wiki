@@ -1,5 +1,3 @@
-Here is the updated wiki content for your ML_Training repository:
-
 ## ML_Training Repository Wiki
 
 ### Overview
